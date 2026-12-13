@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的开源项目 · wudingshangfang-sketch</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0f1220;color:#e8eaf2;min-height:100vh;padding:48px 20px}
+  .wrap{max-width:900px;margin:0 auto}
+  h1{font-size:32px;margin-bottom:8px}
+  .sub{color:#9aa3b8;margin-bottom:36px;line-height:1.6}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .card{background:#1a1f33;border:1px solid #2a3152;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px}
+  .card h2{font-size:20px}
+  .card p{color:#b7bdd1;line-height:1.65;font-size:14px;flex:1}
+  .tag{display:inline-block;background:#26305a;color:#9db4ff;border-radius:999px;padding:2px 10px;font-size:12px;margin-right:6px}
+  .links{display:flex;gap:10px;flex-wrap:wrap}
+  a.btn{text-decoration:none;border-radius:10px;padding:9px 16px;font-size:14px;font-weight:600}
+  a.demo{background:#4f7cff;color:#fff}
+  a.repo{background:transparent;color:#cdd6f4;border:1px solid #3a4370}
+  footer{margin-top:40px;color:#7c849c;font-size:13px;line-height:1.7}
+  footer a{color:#9db4ff}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>我的开源项目</h1>
+  <p class="sub">用 AI 辅助开发的零依赖小工具，全部开源、免费、点开就能用。<br>开发分工：Gemini 主力 · ChatGPT 辅助 · DeepSeek 其次</p>
+  <div class="grid">
+    <div class="card">
+      <h2>🎵 纯音工坊 PureTone Studio</h2>
+      <p>自动生成纯音乐：治愈钢琴、雨夜 Lo-fi、国风五声、星空氛围、咖啡馆爵士五种风格，种子分享、钢琴卷帘可视化，可导出 WAV 和 MIDI。</p>
+      <div><span class="tag">音乐生成</span><span class="tag">零依赖</span></div>
+      <div class="links">
+        <a class="btn demo" href="https://wudingshangfang-sketch.github.io/puretone-studio/">在线试用</a>
+        <a class="btn repo" href="https://github.com/wudingshangfang-sketch/puretone-studio">GitHub 仓库</a>
+      </div>
+    </div>
+    <div class="card">
+      <h2>📈 股基走势 Stock &amp; Fund Viewer</h2>
+      <p>查看 A 股、ETF 和公募基金的走势：前复权日线、单位/累计净值、多区间切换、均线 MA5/20/60、本地自选列表。</p>
+      <div><span class="tag">股票基金</span><span class="tag">零依赖</span></div>
+      <div class="links">
+        <a class="btn demo" href="https://wudingshangfang-sketch.github.io/stock-fund-trend-viewer/">在线试用</a>
+        <a class="btn repo" href="https://github.com/wudingshangfang-sketch/stock-fund-trend-viewer">GitHub 仓库</a>
+      </div>
+    </div>
+    <div class="card">
+      <h2>📊 问卷统计 Survey Stats</h2>
+      <p>本地分析问卷 CSV：自动识别单选/多选/量表题，频数百分比、交叉表、卡方检验，结果导出表格贴进论文。数据不上传。</p>
+      <div><span class="tag">问卷分析</span><span class="tag">零依赖</span></div>
+      <div class="links">
+        <a class="btn demo" href="https://wudingshangfang-sketch.github.io/survey-stats/">在线试用</a>
+        <a class="btn repo" href="https://github.com/wudingshangfang-sketch/survey-stats">GitHub 仓库</a>
+      </div>
+    </div>
+  </div>
+  <footer>
+    GitHub 主页：<a href="https://github.com/wudingshangfang-sketch">github.com/wudingshangfang-sketch</a><br>
+    全部项目采用 MIT 许可证，欢迎使用、提 Issue 和贡献代码。
+  </footer>
+</div>
+</body>
+</html>
